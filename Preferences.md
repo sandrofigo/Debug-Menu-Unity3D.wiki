@@ -1,1 +1,1 @@
-It is possible to change some settings of Debug Menu in the Unity Editor.
+It is possible to change some settings of the Debug Menu in the Unity Editor.
