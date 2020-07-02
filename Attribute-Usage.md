@@ -16,7 +16,36 @@ private void Foo()
 
 ### Custom Name
 
+The `Name` property can be used to override the name of the button that executes the marked method.
+
+```csharp
+[DebugMethod(Name = "My Custom Name")]
+private void Foo()
+{
+    // ...
+}
+```
+
 ### Use Return Value
+
+The last return value of each invoked method through the Debug Menu is cached and can be used in subsequent method invocations, when the `UseReturnValue ` property is set to true.
+
+```csharp
+// Return a simple `GameObject`; the Debug Menu stores the return value for later use
+[DebugMethod]
+private GameObject CreateGameObject()
+{
+    GameObject g = new GameObject("My GameObject");
+    return g;
+}
+
+// If we first invoke 'CreateGameObject()' and then the method below we will see "My GameObject" printed to the Unity console
+[DebugMethod(UseReturnValue = true)]
+private void UseReturnValue(GameObject input)
+{
+    Debug.Log(input.name);
+}
+```
 
 ### Parameters
 
