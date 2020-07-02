@@ -26,7 +26,7 @@ private void Foo()
 }
 ```
 
-### Use Return Value
+### Return Value
 
 The last return value of each invoked method through the Debug Menu is cached and can be used in subsequent method invocations, when the `UseReturnValue ` property is set to true. The method that uses the property must have the correct parameters (one parameter with the expected type).
 
