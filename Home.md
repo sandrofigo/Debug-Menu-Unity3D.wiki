@@ -23,4 +23,4 @@ public class Foo : MonoBehaviour
 
 In this example, when the component `Foo` is attached to a game object that is active in the scene and you enter play mode, you can press <kbd>F3</kbd> to open the Debug Menu at runtime.
 
-Additional features for the attributes can be found [here](https://github.com/sandrofigo/Debug-Menu-Unity3D/wiki/Attribute-Usage).
+Additional features for the attributes can be found on the [Attribute-Usage](https://github.com/sandrofigo/Debug-Menu-Unity3D/wiki/Attribute-Usage) page.
