@@ -7,15 +7,16 @@ First you need to add the Debug Menu to your Unity project. You can do this in s
 * Fork the repository and add it as a submodule in git
 
 After that you can simply use the method attribute `DebugMethod` on any instance method on a `MonoBehaviour`.
+```csharp
+using DebugMenu;
+using UnityEngine;
 
-    using DebugMenu;
-    using UnityEngine;
-
-    public class Foo : MonoBehaviour
+public class Foo : MonoBehaviour
+{
+    [DebugMethod]
+    public void Bar()
     {
-        [DebugMethod]
-        public void Bar()
-        {
-            Debug.Log("Hello World!");
-        }
+        Debug.Log("Hello World!");
     }
+}
+```
