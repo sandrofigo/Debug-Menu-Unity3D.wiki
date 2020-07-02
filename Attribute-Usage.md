@@ -50,6 +50,17 @@ private void UseReturnValue(GameObject input)
 
 ### Parameters
 
+By simply passing parameters to the `DebugMethod`, multiple buttons will be generated, that pass the respective parameter to the invoked method.
+
+```csharp
+// This will create three buttons that invoke the method with the respective parameter (1, 2, 3).
+[DebugMethod(1, 2, 3)]
+private void Foo(int i)
+{
+    Debug.Log(i);
+}
+```
+
 ## DebugMethodPriority
 
 The `DebugMethodPriority` attribute is a class attribute that controls the ordering of the generated buttons. Classes with a higher priority place their buttons more to the left than others.
