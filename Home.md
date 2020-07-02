@@ -8,4 +8,14 @@ First you need to add the Debug Menu to your Unity project. You can do this in s
 
 After that you can simply use the method attribute `DebugMethod` on any instance method on a `MonoBehaviour`.
 
+    using DebugMenu;
+    using UnityEngine;
 
+    public class Foo : MonoBehaviour
+    {
+        [DebugMethod]
+        public void Bar()
+        {
+            Debug.Log("Hello World!");
+        }
+    }
